@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratorio Dental Arriaza</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f8fb;
+      color: #333;
+    }
+
+    header {
+      background: #0a4d68;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #088395;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5') no-repeat center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .whatsapp {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #25D366;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #0a4d68;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Laboratorio Dental Arriaza</h1>
+  <p>Calidad y precisión en cada sonrisa</p>
+</header>
+
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="hero">
+  <h2>Expertos en prótesis dentales</h2>
+</div>
+
+<section class="section" id="servicios">
+  <h2>Nuestros Servicios</h2>
+  <div class="services">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5" alt="Prótesis dental">
+      <h3>Prótesis Parcial Flex</h3>
+      <p>Prótesis flexibles cómodas y estéticas para el paciente.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db" alt="Coronas">
+      <h3>Coronas de Porcelana</h3>
+      <p>Alta estética y resistencia para restauraciones dentales.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5" alt="Removibles">
+      <h3>Removibles Metálicos</h3>
+      <p>Estructuras metálicas duraderas y funcionales.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="contacto">
+  <h2>Contacto</h2>
+  <p>📍 Colonia Zacamil, El Salvador</p>
+  <p>📞 7879-7975</p>
+  <p>📧 laboratorioarriaza@email.com</p>
+
+  <a class="whatsapp" href="https://wa.me/50378797975" target="_blank">
+    Contactar por WhatsApp
+  </a>
+</section>
+
+<footer>
+  <p>&copy; 2026 Laboratorio Dental Arriaza - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
